@@ -138,8 +138,6 @@ pdf_mcp/
 │   ├── __init__.py
 │   └── pdf_manager.py
 │
-├── parsers/
-│   └── pymupdf_parser.py
 │
 ├── sample_books/
 │
